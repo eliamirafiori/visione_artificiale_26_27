@@ -1,11 +1,8 @@
 import cv2
-import matplotlib.pyplot as plt
 import numpy as np
 
-from matplotlib.colors import ListedColormap
 from sklearn.cluster import KMeans
-from sklearn.decomposition import PCA
-from sklearn.metrics import ConfusionMatrixDisplay, accuracy_score, confusion_matrix
+from sklearn.metrics import accuracy_score
 from sklearn.model_selection import train_test_split
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.preprocessing import StandardScaler
