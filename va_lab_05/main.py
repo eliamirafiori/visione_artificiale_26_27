@@ -14,7 +14,7 @@ from utility import generate_dataset, plot_results, plot_comparison
 # STEP 1: CREATE 300 SIMPLE OBJECT IMAGES (3 CLASSES)
 # ===========================================================================
 CLASS_NAMES = ["Ball", "Cookie", "Star"]
-SAMPLES_PER_CLASS = 10
+SAMPLES_PER_CLASS = 100
 
 images, labels = generate_dataset()
 

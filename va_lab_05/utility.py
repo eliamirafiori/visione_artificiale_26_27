@@ -7,7 +7,7 @@ from sklearn.decomposition import PCA
 from sklearn.metrics import ConfusionMatrixDisplay, accuracy_score, confusion_matrix
 
 CLASS_NAMES = ["Ball", "Cookie", "Star"]
-SAMPLES_PER_CLASS = 40
+SAMPLES_PER_CLASS = 100
 IMG_SIZE = 64
 
 

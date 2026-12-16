@@ -28,7 +28,7 @@ from utility import generate_dataset, plot_results, plot_comparison
 #   - Star   : Spiky 5-point star, yellow, strong directional edges
 
 CLASS_NAMES = ["Ball", "Cookie", "Star"]
-SAMPLES_PER_CLASS = 10
+SAMPLES_PER_CLASS = 40
 
 images, labels = generate_dataset()
 
