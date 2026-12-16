@@ -147,15 +147,3 @@ for col, (title, preds) in enumerate(results):
 
 plt.tight_layout()
 plt.show()
-
-
-# ===========================================================================
-# CHECK YOUR UNDERSTANDING (DISCUSS OR WRITE ANSWERS AS COMMENTS)
-# ===========================================================================
-# Q1: Before completing TODO 1 (when roughness = 0), which two classes were
-#     confused in the confusion matrix, and why?
-#
-# Q2: Why did accuracy improve after completing TODO 2 (StandardScaler)?
-#
-# Q3: Why does K-Means sometimes score lower than k-NN and Linear SVM even
-#     when given the exact same features? (Hint: Does K-Means see `y_train`?)
