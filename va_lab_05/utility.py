@@ -11,7 +11,7 @@ SAMPLES_PER_CLASS = 40
 IMG_SIZE = 64
 
 
-def generate_dataset():
+def generate_dataset(): 
     rng = np.random.default_rng(42)
 
     images = []
